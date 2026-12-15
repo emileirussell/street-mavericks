@@ -1,0 +1,1 @@
+Activate FormSubmit: publish site, submit a test from each form, open activation email sent to streetmavericks2025@gmail.com and confirm. Submit again and verify inbox. Keep CAPTCHA enabled. For approved builds edit the builds array in index.html and upload photos into assets/.
